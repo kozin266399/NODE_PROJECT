@@ -9,6 +9,11 @@ This is a Node.js project that I built to practice backend development.
 - API routes
 - Database integration
 
+## API Endpoints
+
+- GET /api/users
+- POST /api/login
+
 ## Tech Stack
 - Node.js
 - Express
@@ -17,6 +22,17 @@ This is a Node.js project that I built to practice backend development.
 ## How to run
 npm install
 npm start
+
+## Challenges
+- Handling authentication
+- Connecting MongoDB
+
+## What I learned
+- How to build REST API
+- Backend structure
+
+## API Testing
+You can test using Postman.
 
 ## Author
 Aiden Leo
